@@ -275,16 +275,12 @@
   <main class="container">
     <p class="production">RANDOM OUTPUT / BAD IDEA</p>
     <h1>BAD IDEA<br>GENERATOR</h1>
-    <p class="subtitle">
-      For questionable decision making.
-    </p>
 
     <button class="generate-button" id="generateButton">
       Give Me a Bad Idea
     </button>
 
     <section class="result" id="result">
-      <div class="result-label" id="severityLabel">BAD IDEA</div>
       <div class="idea" id="idea">Stay friends with your ex.</div>
 
       <div class="meter-title">Bad Idea Meter</div>
@@ -387,7 +383,6 @@
     const resultButton = document.getElementById("resultButton");
     const result = document.getElementById("result");
     const idea = document.getElementById("idea");
-    const severityLabel = document.getElementById("severityLabel");
     const meterFill = document.getElementById("meterFill");
     const meterLabel = document.getElementById("meterLabel");
     const score = document.getElementById("score");
@@ -441,7 +436,6 @@
       idea.textContent = text;
       score.textContent = value + "%";
       meterFill.style.width = value + "%";
-      severityLabel.textContent = getSeverity(value);
       meterLabel.textContent = getSeverity(value);
       regret.textContent = getRegret(value);
       damage.textContent = getDamage(value);
