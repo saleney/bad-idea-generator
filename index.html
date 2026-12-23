@@ -269,11 +269,13 @@
     .salene-home-link:hover, .salene-home-link:focus-visible { background: none; text-decoration: underline; outline-color: #98553d; }
     button:focus-visible { outline: 2px solid #252622; outline-offset: 4px; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+      /* Less template-like (Dec 2026): button and labels in normal case and spacing; the big title keeps its shout. */
+    .generate-button, .meter-title, .stat-title, .footer, .result-label { text-transform: none; letter-spacing: normal; }
+    .stat-title, .footer { font-size: 12px; }
   </style>
 </head>
 <body>
   <main class="container">
-    <p class="production">RANDOM OUTPUT / BAD IDEA</p>
     <h1>BAD IDEA<br>GENERATOR</h1>
 
     <button class="generate-button" id="generateButton">
